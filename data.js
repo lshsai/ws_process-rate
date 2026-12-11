@@ -27,6 +27,6 @@ const reportData = {
         { date: '2026-09-04', label: '09/02', prog1: 37.9, prog2: 44.52 },
         { date: '2026-10-07', label: '10/07', prog1: 43.74, prog2: 48.64 },
         { date: '2026-11-09', label: '11/09', prog1: 47.17, prog2: 52.38 },
-        { date: '2026-11-09', label: '12/08', prog1: 52.15, prog2: 57.03 },
+        { date: '2026-12-08', label: '12/08', prog1: 52.15, prog2: 57.03 },
     ]
 };
